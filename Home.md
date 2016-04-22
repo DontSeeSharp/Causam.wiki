@@ -5,5 +5,5 @@ Layout - Use Transparent header from [here](https://getmdl.io/components/index.h
 Background layoutile - leia mingi sobiv.  
 TextField - [Multiline textfield](https://github.com/DontSeeSharp/Causam/wiki/Multiline-textfield)  
 Text - [text](https://github.com/DontSeeSharp/Causam/wiki/Text-in-material-design)  
-Stylesheet - [Stylesheet](https://github.com/DontSeeSharp/Causam/wiki/Stylesheet)
+Stylesheet - [Stylesheet](https://github.com/DontSeeSharp/Causam/wiki/Stylesheet)  
 Button - [Button](https://github.com/DontSeeSharp/Causam/wiki/Button)
